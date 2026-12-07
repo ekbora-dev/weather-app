@@ -36,3 +36,7 @@ npm run dev
 This command gives you the link where the website is hosted on your computer, you can open it on your favourite browser
 
 # Enjoy  :) !
+
+### Screenshot from the application when launched :
+
+![screenshot_of_app](media/screenshot_meteo_appli.png)
